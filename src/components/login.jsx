@@ -1,4 +1,5 @@
 import './login.css'
+import { Link } from "react-router-dom";
 export default function Login() {
 
     return <>
@@ -10,7 +11,10 @@ export default function Login() {
         <div></div>
         <button>Login</button>
         <div></div>
-        <button>Register</button>
+        <Link to="/register">
+  <button className="register-btn">Register</button>
+</Link>
+
      </div>
     </>
 }
