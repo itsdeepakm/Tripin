@@ -1,5 +1,10 @@
 import './navbar.css'
 import Logo from '../assets/logo.jpeg'
+import Login from './login'
+import { Link } from "react-router-dom";
+
+
+
 export default function Navbar() {
   return (
     <>
@@ -11,11 +16,11 @@ export default function Navbar() {
           <h3 className="name">Tripin</h3>
         </div>
         <div className="nav-links">
-          <a href="#">Home</a>
-          <a href="#">About</a>
-          <a href="#">Contact</a>
-          <a href="#">Travel</a>
-          <a href="#">Login</a>
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/contact">Contact</Link>
+          <Link to="/travel">Travel</Link>
+          <Link to="/login">Login</Link>
         </div>
       </nav>
     </>
